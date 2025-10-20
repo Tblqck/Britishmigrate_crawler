@@ -1,6 +1,4 @@
-Absolutely! Here’s a polished, **GitHub-ready README** for your project, with badges, TL;DR, code snippets, and clear sections. You can drop this directly into your repo:
 
----
 
 # GovUK Nigeria Sections Scraper & AI Summarizer
 
@@ -147,8 +145,4 @@ result = process_page(row)
 
 MIT License – free to use, modify, and share.
 
----
 
-If you want, I can also **design a “repo showcase” section with screenshots and workflow diagrams** to make it look extra professional on GitHub. This will make your portfolio shine.
-
-Do you want me to do that next?
