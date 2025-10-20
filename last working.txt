@@ -1,0 +1,292 @@
+{
+scraper.py
+{
+import requests
+from bs4 import BeautifulSoup
+
+def scrape_govuk_page(url):
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text, 'html.parser')
+    output_lines = []
+
+    # Page title
+    if soup.title:
+        output_lines.append(f"Page Title: {soup.title.string.strip()}")
+        output_lines.append("=" * 60)
+
+    # Walk through HTML body
+    for tag in soup.body.find_all(recursive=True):
+        if tag.name in ['h1', 'h2', 'h3']:
+            output_lines.append(f"\n{tag.name.upper()}: {tag.get_text(strip=True)}")
+
+        elif tag.name == 'p':
+            full_text = ""
+            for child in tag.children:
+                if isinstance(child, str):
+                    full_text += child.strip()
+                elif child.name == 'a' and child.get('href'):
+                    link_text = child.get_text(strip=True)
+                    href = child['href']
+                    full_text += f"{link_text} ({href})"
+                else:
+                    full_text += child.get_text(strip=True)
+            output_lines.append(f"Paragraph: {full_text.strip()}")
+
+        elif tag.name == 'ul':
+            for li in tag.find_all('li'):
+                output_lines.append(f" - {li.get_text(strip=True)}")
+
+        elif tag.name == 'table':
+            output_lines.append("\n[Table]")
+            for row in tag.find_all('tr'):
+                cols = [col.get_text(strip=True) for col in row.find_all(['td', 'th'])]
+                output_lines.append(" | ".join(cols))
+
+    return output_lines
+
+}}
+main.py
+{
+
+{
+import pandas as pd
+import time
+import os
+from scraper import scrape_govuk_page
+from cleaner import remove_common_phrases_and_structure
+from saver import save_to_csv
+from clean_csv_duplicates import clean_exact_duplicates
+
+# === CONFIG ===
+CSV_PATH = r"C:\Users\kate\Documents\packing---Tblack\Migrate-AI\govuk_nigeria_sections.csv"
+WAIT_BETWEEN_REQUESTS = 1  # in seconds
+MAX_DEPTH = 3  # how many total waves of scraping to allow (avoid infinite loops)
+
+
+def load_existing_links(csv_path):
+    import os
+    try:
+        abs_path = os.path.abspath(csv_path)
+        print(f"📂 Attempting to read: {abs_path}")
+
+        try:
+            df = pd.read_csv(csv_path, encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            print("⚠️ UTF-8 decode failed, retrying with latin1 (Windows-1252)...")
+            df = pd.read_csv(csv_path, encoding="latin1")
+
+        print(f"📝 Columns found: {df.columns.tolist()}")
+
+        if "Article_Link" not in df.columns:
+            print("⚠️ CSV missing 'Article_Link' column. Returning empty set.")
+            return set()
+
+        return set(df["Article_Link"].dropna().unique())
+
+    except FileNotFoundError:
+        print(f"⚠️ CSV not found at {csv_path}. Starting fresh.")
+        return set()
+
+    except Exception as e:
+        print(f"⚠️ Failed to load CSV: {e}")
+        return set()
+
+
+def smart_crawl_and_clean(csv_path):
+    visited_links = set()
+    all_links_to_process = load_existing_links(csv_path)
+    round_count = 0
+
+    while all_links_to_process and round_count < MAX_DEPTH:
+        print(f"\n🔁 Starting Round {round_count + 1} with {len(all_links_to_process)} links")
+        new_links_discovered = set()
+
+        for link in list(all_links_to_process):
+            if link in visited_links:
+                continue
+
+            try:
+                # Scrape
+                print(f"\n🌐 Scraping: {link}")
+                scraped_content = scrape_govuk_page(link)
+
+                # Clean
+                df, _ = remove_common_phrases_and_structure(scraped_content, page_url=link)
+
+                # Save
+                save_to_csv(df, csv_path)
+
+                # Add new links found in this run
+                if "Article_Link" in df.columns:
+                    new_links = set(df["Article_Link"].dropna().unique())
+                    new_links_discovered.update(new_links)
+
+                visited_links.add(link)
+                time.sleep(WAIT_BETWEEN_REQUESTS)
+
+            except Exception as e:
+                print(f"❌ Error processing {link}: {e}")
+
+        # Deduplicate
+        clean_exact_duplicates(csv_path, csv_path)
+        print("🧹 Cleaned duplicate rows.")
+
+        # Load updated link list and figure out new ones to process
+        all_known_links = load_existing_links(csv_path)
+        all_links_to_process = new_links_discovered - visited_links
+
+        round_count += 1
+
+    print("✅ Smart crawling completed.")
+
+
+# === Run ===
+if __name__ == "__main__":
+    smart_crawl_and_clean(CSV_PATH)
+
+
+}}
+
+{
+saver.py
+{
+import pandas as pd
+import os
+
+def save_to_csv(df, path, encoding='utf-8-sig'):
+    if os.path.exists(path):
+        df.to_csv(path, mode='a', header=False, index=False, encoding=encoding)
+    else:
+        df.to_csv(path, mode='w', header=True, index=False, encoding=encoding)
+}}
+
+{
+cleaner.py
+{
+import pandas as pd
+from collections import Counter
+import re
+
+def remove_common_phrases_and_structure(scraped_lines, page_url, min_occurrences=5, phrase_length=5):
+    # Extract title
+    section_title = ""
+    for line in scraped_lines:
+        if line.startswith("Page Title:"):
+            section_title = line.replace("Page Title:", "").strip()
+            break
+
+    # Structure content into rows
+    data = []
+    current_title = ""
+    current_desc = ""
+    current_links = []
+
+    # Collect text blocks for phrase analysis
+    text_blocks = []
+
+    for line in scraped_lines:
+        line = line.strip()
+
+        if re.match(r'^(H[1-6]):', line):
+            if current_title and current_desc:
+                text_blocks.append(current_desc)
+                data.append({
+                    "Page_URL": page_url,
+                    "Section_Title": section_title,
+                    "Section_Summary": "",
+                    "Article_Title": current_title,
+                    "Article_Description": current_desc.strip(),
+                    "Article_Link": " | ".join(current_links)
+                })
+            current_title = re.sub(r'^(H[1-6]):', '', line).strip()
+            current_desc = ""
+            current_links = []
+
+        elif line.startswith("Paragraph:"):
+            if current_desc:
+                text_blocks.append(current_desc)
+                data.append({
+                    "Page_URL": page_url,
+                    "Section_Title": section_title,
+                    "Section_Summary": "",
+                    "Article_Title": current_title,
+                    "Article_Description": current_desc.strip(),
+                    "Article_Link": " | ".join(current_links)
+                })
+                current_desc = ""
+                current_links = []
+
+            paragraph = line.replace("Paragraph:", "").strip()
+            links = re.findall(r'\((https?://[^\)]+)\)', paragraph)
+            text_only = re.sub(r'\s*\(https?://[^\)]+\)', '', paragraph)
+            current_desc = text_only.strip()
+            current_links = links
+
+        else:
+            current_desc += " " + line.strip()
+
+    # Final push
+    if current_title and current_desc:
+        text_blocks.append(current_desc)
+        data.append({
+            "Page_URL": page_url,
+            "Section_Title": section_title,
+            "Section_Summary": "",
+            "Article_Title": current_title,
+            "Article_Description": current_desc.strip(),
+            "Article_Link": " | ".join(current_links)
+        })
+
+    # Phrase cleaning
+    phrase_counter = Counter()
+    for text in text_blocks:
+        words = text.split()
+        for i in range(len(words) - phrase_length + 1):
+            phrase = " ".join(words[i:i + phrase_length])
+            phrase_counter[phrase] += 1
+
+    frequent_phrases = [phrase for phrase, count in phrase_counter.items() if count >= min_occurrences]
+
+    # Clean text in DataFrame
+    for row in data:
+        for phrase in frequent_phrases:
+            row["Article_Description"] = re.sub(r'\b' + re.escape(phrase) + r'\b', '', row["Article_Description"])
+        row["Article_Description"] = row["Article_Description"].strip()
+
+    return pd.DataFrame(data), frequent_phrases
+}}
+{
+clean_csv_duplicates.py
+{
+import pandas as pd
+
+def clean_exact_duplicates(input_path, output_path):
+    try:
+        try:
+            df = pd.read_csv(input_path, encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            print("⚠️ UTF-8 decode failed in dedup, retrying with latin1...")
+            df = pd.read_csv(input_path, encoding="latin1")
+
+        before = len(df)
+        df = df.drop_duplicates()
+        after = len(df)
+
+        print(f"🧹 Removed {before - after} duplicate rows.")
+
+        # Always save back as UTF-8 (clean, portable)
+        df.to_csv(output_path, index=False, encoding="utf-8-sig")
+
+    except Exception as e:
+        print(f"❌ Error cleaning duplicates: {e}")
+}}
+
+{
+    
+    govuk_nigeria_sections.csv
+{
+Page_URL,Section_Title,Section_Summary,Article_Title,Article_Description,Article_Link
+https://www.gov.uk/world/nigeria,Emergency help for British nationals in Nigeria,"Get help if you're the victim of crime, you've been arrested, or are affected by a crisis abroad.",British Deputy High Commission Lagos,The British Deputy High Commission in Lagos maintains and develops relations between the UK and Nigeria.,https://www.gov.uk/world/organisations/british-deputy-high-commission-lagos
+https://www.gov.uk/world/nigeria,Emergency help for British nationals in Nigeria,"Get help if you're the victim of crime, you've been arrested, or are affected by a crisis abroad.",British High Commission Abuja,The British High Commission in Abuja maintains and develops relations between the UK and Nigeria.,https://www.gov.uk/world/organisations/british-high-commission-abuja
+
+}}

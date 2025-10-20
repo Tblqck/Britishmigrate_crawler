@@ -1,0 +1,643 @@
+﻿Page_URL,AI_Extracted_Content,AI_Extracted_Links,Clean_Original_Links
+https://devtracker.fcdo.gov.uk/countries/NG,"### Core Details Extracted:
+1. **Active Programmes**: 51  
+2. **Country Focus**: Nigeria  
+3. **Data Availability**:  
+   - Sectors grouped by Development Assistance Committee (DAC) classifications (percentage of country budgets).  
+   - Programme budget totals by approval year.  
+   - IATI Activity Data for Nigeria is available for download (link not explicitly provided).  
+4. **Cookie Settings**: Users can manage analytics cookies.  
+
+### Valid Links Extracted:
+1. **Cookie Settings**:  
+   - `/cookies` (for changing cookie preferences).  
+   *Note: Fragment links (e.g., `#`) were excluded as they are not navigable resources.*  
+
+### Additional Observations:
+- **Footer Links Mentioned** (but URLs not provided):  
+  `About`, `Accessibility Statement`, `Custom Codes`, `Glossary`, `Privacy Policy`, `Contact Us`.  
+- **Navigation Links** (no URLs provided):  
+  `Home`, `Aid by Sector`, `Aid by Location`, `Aid by Department`, `Summary`, `ActiveProgrammes (51)`.  
+- **IATI Download**: The text mentions data availability, but no direct link is included in the snippet.  
+
+**Note**: Only explicit, actionable links (e.g., `/cookies`) are extracted. Other referenced pages lack URLs and cannot be included.",,
+https://www.gov.uk/check-british-citizen,"Based on the provided text, here are the core details and valid links:
+
+### Core Details:
+1. **Automatic Citizenship Conditions** (based on birth circumstances):
+   - Born in UK/British colony before 1 January 1983
+   - Born in UK between 1 January 1983 – 1 October 2000
+   - Born in UK between 2 October 2000 – 29 April 2006
+   - Born in UK between 30 April 2006 – 30 June 2021
+   - Born in UK on/after 1 July 2021
+   - Born outside the UK or stateless
+
+2. **Non-Automatic Citizenship**:  
+   If not automatically a citizen, you may apply to become a British citizen.
+
+3. **Rights of British Citizens**:
+   - Live and work in the UK free of immigration controls.
+   - Apply for a UK passport.
+
+---
+
+### Valid Links (relative paths):
+1. `/british-citizenship`  
+   *Context:* Application link for non-automatic citizenship.  
+   *(Appears after: ""you may still be able to apply to become a British citizen"")*
+
+2. `/browse/abroad/passports`  
+   *Context:* Application link for UK passports.  
+   *(Appears after: ""You can also apply for a UK passport"")*
+
+---
+
+### Notes:
+- **No absolute URLs** (e.g., `https://gov.uk/...`) are provided in the text; only relative paths are given.  
+- Links were extracted exclusively from explicit URL paths enclosed in parentheses (`/british-citizenship`, `/browse/abroad/passports`).  
+- ""Related Content"" bullet points did not contain links; only descriptive text.",https://gov.uk/...`,
+https://www.gov.uk/emergency-travel-document,"### Core Details Extracted:
+
+1. **Eligibility Criteria for Emergency Travel Document (ETD)**:
+   - Must be a **British national** outside the UK.
+   - Need to travel **within 6 weeks**.
+   - Valid reasons for ETD:  
+     - UK passport lost, stolen, damaged, full, recently expired, or held by HM Passport Office/foreign embassy.
+     - Cannot renew/replace passport abroad before travel.
+   - **Critical requirement**: Must have held a valid UK passport **issued on or after 1 January 2006**.
+   - If no post-2006 passport: Typically ineligible for ETD (must apply for a full UK passport instead).
+
+2. **Exceptional Circumstances Allowance** (for those without a post-2006 passport):
+   - **Requirements**:  
+     - Must have/be eligible for British nationality.
+     - Outside the UK with urgent travel needed within 6 weeks.
+     - Urgent/unplanned travel due to ""exceptional circumstances.""
+   - **Examples of exceptions**:  
+     - Unexpected childbirth.  
+     - Urgent overseas medical treatment.  
+     - Funeral of a close relative.  
+   - **Excluded reasons** (non-urgent): Holidays, weddings, family events, job interviews.  
+   - **Proof required**: Evidence of urgency/necessity; applications assessed case-by-case.
+
+3. **Document Limitations**:
+   - Valid for **one single/return journey** only.
+   - Maximum of **5 transit countries** allowed.
+
+4. **Special Notes**:
+   - ETD is for urgent travel when a standard passport is unavailable.
+   - Post-2006 passport is a strict requirement unless exceptional circumstances apply.
+
+---
+
+### Valid Links Extracted:
+1. [Apply for a UK passport](/overseas-passports)  
+   (Replacement option if ineligible for ETD due to no post-2006 passport).
+
+---
+
+### Related Content (Contextual References, No Direct URLs Provided):
+- ""Get a passport urgently""  
+- ""Support for British nationals abroad""  
+  *(Note: These appear as section headings or adjacent links but lack explicit URLs in the source text.)*",,
+https://www.contact.service.csd.fcdo.gov.uk/posts/nigeria/british-deputy-high-commission-lagos,"Based on the provided page content, I've extracted the core details and valid links as follows:
+
+### Core Details
+- **Main Title**: Help for British people abroad and FCDO general enquiries  
+- **Travel Advice Section**: Travel advice for a specific country or territory  
+- **Support Links Section**:  
+  - How to contact the Foreign, Commonwealth and Development Office (FCDO).  
+  - Press, business, and diplomatic invitations  
+  - Get help abroad if you require digital assistance  
+- **Footer Elements**:  
+  - Privacy Notice  
+  - Cookies  
+  - Accessibility Statement  
+  - Terms and Conditions  
+
+### Valid Links (Absolute URLs)
+1. **Press, business, and diplomatic invitations**:  
+   URL: `https://www.gov.uk/general-enquiries/find-embassy`
+2. **Get help abroad if you require digital assistance**:  
+   URL: `https://www.gov.uk/assistance`
+
+### Notes:
+- Links were converted to absolute URLs using the base `https://www.gov.uk` domain (standard for FCDO services).  
+- The footer elements (Privacy Notice, Cookies, etc.) did not include explicit URLs in the source text, so no links are provided for them.  
+- The first support item (""How to contact..."") contains no link and is only listed as a core detail.",https://www.gov.uk/general-enquiries/find-embassy` | https://www.gov.uk/assistance` | https://www.gov.uk`,
+https://www.gov.uk/foreign-travel-advice/nigeria,"Based on the provided text, here's a breakdown of core details and valid links:
+
+### Core Details (Travel Advisory for Nigeria)
+**States with ""Against ALL Travel"" (Full State):**
+- Borno State
+- Yobe State
+- Adamawa State
+- Gombe State
+- Katsina State
+- Zamfara State  
+
+**States with ""Against ALL BUT ESSENTIAL Travel"" (Full State):**  
+- Bauchi State  
+- Kaduna State  
+- Kano State  
+- Kebbi State  
+- Jigawa State  
+- Sokoto State  
+- Niger State  
+- Kogi State  
+- Plateau State  
+- Taraba State  
+- Abia State  
+- Anambra State  
+- Imo State  
+
+**Partial-State Advisories:**  
+- **Against ALL Travel:**  
+  Riverine/swamp areas of **Delta, Bayelsa, Rivers, Akwa Ibom, and Cross River states** (boat-accessible areas only).  
+
+- **Against ALL BUT ESSENTIAL Travel:**  
+  Non-riverine areas of **Delta, Bayelsa, and Rivers States** (road-accessible areas only).  
+
+### Key Additional Notes  
+- Travel insurance may be invalidated if traveling against FCDO advice.  
+- No travel is guaranteed safe; travelers should research destinations, read the full advisory, and obtain comprehensive travel insurance covering emergencies.  
+- Customized advice is provided for:  
+  - Women travelers  
+  - Disabled travelers  
+  - LGBTQ+ travelers  
+  - Solo/independent travelers  
+  - Volunteer/adventure travel  
+
+### Valid Links  
+Only one explicit link is included in the text:  
+1. **/foreign-travel-advice/nigeria/regional-risks**  
+   - *Description*: Explains why FCDO advises against travel.  
+   - *Full URL (assuming gov.uk base)*: `https://www.gov.uk/foreign-travel-advice/nigeria/regional-risks`  
+
+### Non-Link References (Text Mentions without URLs)  
+- ""Get travel advice updates""  
+- ""Sign up to get email notifications""  
+- Social media accounts (X, Facebook, Instagram)  
+- General advice sections (women travelers, disability travel, etc.)  
+- Policy pages (""About FCDO travel advice,"" ""Support for British nationals,"" etc.)  
+
+### Summary  
+- **Travel Warnings**: Categorized state-by-state with distinctions for riverine/non-riverine zones.  
+- **Links**: Only one valid link (`/foreign-travel-advice/nigeria/regional-risks`) is provided; other references are textual without embedded URLs.",https://www.gov.uk/foreign-travel-advice/nigeria/regional-risks`,https://www.gov.uk/foreign-travel-advice/nigeria/email-signup | https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftravelaware%2F&is_from_rle | https://x.com/fcdotravelgovuk | https://www.gov.uk/guidance/foreign-travel-insurance | https://www.facebook.com/FCDOTravel/ | https://www.gov.uk/guidance/about-foreign-commonwealth-development-office-travel-advice
+https://www.gov.uk/government/publications/nigeria-list-of-lawyers,"Based on the provided webpage text, here's a clear extraction of core details and valid links:
+
+### Core Details:
+1. **Service Purpose**:  
+   - Provides lists of English-speaking lawyers abroad for British nationals.  
+   - Helps find lawyers by **country/specific location** or **area of legal expertise**.  
+
+2. **Language Verification**:  
+   - All listed lawyers confirm they can provide services in **English**.  
+
+3. **Legal Specialization Note**:  
+   - For notary services (authentication of legal documents), users should use the separate service: **""Find a notary abroad""**.  
+
+4. **Liability Disclaimer**:  
+   - The FCDO accepts **no liability** for financial loss/damage from using listed providers.  
+   - Lists are **non-exhaustive and not recommendations** (see full terms).  
+
+5. **User Actions**:  
+   - Submit feedback to improve the service.  
+   - File complaints about listed lawyers.  
+   - Apply to be added to the service (for non-UK-based lawyers qualified to serve British nationals in English).  
+
+---
+
+### Valid Links:
+- **Terms and Conditions**: `/help/terms-and-conditions`  
+- **File a Complaint**: `/complain/provider-complaint/form`  
+- **Apply as a Lawyer**: `/application/lawyers`  
+
+*(Note: Relative URLs imply they belong to the same domain as the service. Absolute URLs would require the base domain, e.g., `[https://service-domain]` + `/help/terms-and-conditions`)*  
+
+### Additional Notes:
+- Links like ""Feedback,"" ""Privacy,"" ""Cookies,"" etc., are mentioned but lack explicit paths/URLs in the provided text and thus are not extractable as valid links.  
+- ""Find a notary abroad"" has no associated link in the snippet.  
+- Service is in **beta**; user feedback is encouraged for improvements.",https://service-domain]`,https://www.smartsurvey.co.uk/s/Find-a-Professional/ | https://www.gov.uk/guidance/find-a-notary-abroad
+https://www.gov.uk/government/world/organisations/british-high-commission-abuja,"### Core Details:  
+**Purpose**:  
+- Maintains and develops relations between the UK and Nigeria.  
+- Monitors Nigeria's political situation and strengthens bilateral relationships.  
+- Provides services to British nationals in Nigeria.  
+
+**Key Services**:  
+- **Travel Advice**: Guidance for travelers in Nigeria (no direct link provided).  
+- **Emergency Travel Documents**: For non-British citizens who may be eligible.  
+- **Consular Fees**: Charged for specific services (no link provided).  
+- **Online Services**: Access UK government services while in Nigeria.  
+- **Additional Location**: Services also available in **Lagos**.  
+
+**Development Work**:  
+ className
+- UK supports Nigeria through **Official Development Assistance (ODA)**.  
+- Focus on poverty reduction, mutual accountability, and transparency.  
+- Track progress via **Development Tracker** (no link provided).  
+
+**Leadership**:  
+- **High Commissioner**: Richard Montgomery CMG.  
+- **Deputy High Commissioner**: Gill Lever OBE.  
+
+**Contact/Address**:  
+- **Physical Address**:  
+  British High Commission, Plot 1137, Diplomatic Drive, Central Business District, Abuja, FCT, Nigeria.  
+- **Access Policy**: Public entry by appointment only.  
+- **Emergency Contact**: Use online form (link below).  
+
+### Valid Links:  
+1. **Contact Form**:  
+   - URL: `https://www.contact.service.csd.fcdo.gov.uk/posts/nigeria/british-high-commission-abuja`  
+   - Purpose: For emergencies or online enquiries.  
+
+**Notes on Missing Links**:  
+- Social media icons (Facebook, X, Flickr, Instagram, LinkedIn, High Commissioner's X) were mentioned without URLs.  
+- Links for ""Nigeria travel advice"", ""consular fees"", ""Development Tracker"", or ""UK government services"" were referenced but **not provided** in the text.  
+- ""Complaints procedure"" and ""Working for British High Commission Abuja"" were listed without URLs.",https://www.contact.service.csd.fcdo.gov.uk/posts/nigeria/british-high-commission-abuja`,https://www.gov.uk/world/nigeria/news | https://www.gov.uk/government/publications/nigeria-consular-fees | https://www.gov.uk/foreign-travel-advice/nigeria | https://www.gov.uk/world/nigeria | https://www.gov.uk/government/world/organisations/british-deputy-high-commission-lagos | https://devtracker.fcdo.gov.uk/countries/NG | https://www.contact.service.csd.fcdo.gov.uk/posts/nigeria/british-high-commission-abuja
+https://www.gov.uk/government/publications/uk-nigeria-development-partnership-summary,"Based on the provided text block, here's a structured extraction of core details and identification of valid links:
+
+### Core Details:
+- **Title**: UK–Nigeria development partnership summary  
+- **Subtitle/Date**: UK–Nigeria development partnership summary, July 2023  
+- **Categories/Tags**:  
+  - Details  
+  - Collection  
+  - Explore the topic  
+  - World locations  
+- **Description**: An overview of Foreign, Commonwealth & Development Office (FCDO) development activity with Nigeria.  
+- **Content**:  
+  The UK–Nigeria Development Partnership Summary provides an overview of theFCDO’s development activity, development priorities, and financial information (including budgets and breakdowns of spend) in Nigeria. It both sets out how theFCDOspends Official Development Assistance (ODA) through development programme work and shows how non-ODA work contributes to development outcomes. It aims to increase transparency in aid spending and demonstrates implementation of the International Development Strategy (IDS) in Nigeria.  
+- **Related Topics (implied anchor texts)**:  
+  - Country and regional development partnership summaries  
+  - Overseas aid transparency  
+  - Nigeria  
+
+### Valid Links:
+**No valid links were found in the provided content.**  
+- While terms like ""Country and regional development partnership summaries"" and ""Overseas aid transparency"" appear to be intended as hyperlinks (based on context), **no actual URLs or href attributes** are present in the text to extract. The snippet only includes anchor text references.  
+- The term ""HTML"" is likely a descriptor for the content format, not a link.  
+
+### Summary:
+- Core metadata (title, date, categories, description) and content were extracted.  
+- **No actionable links** exist in the provided text due to absent URLs. For valid navigation, the source HTML/page context would be needed.  
+
+*(Note: To acquire valid links, direct access to the webpage’s HTML or a live source is required.)*",,https://www.gov.uk/government/publications/uk-governments-strategy-for-international-development
+https://www.gov.uk/guidance/documents-for-british-people-abroad,"### Core Details  
+
+#### 1. **Marriage and Civil Partnership**  
+- Documents needed for marriage/partnership abroad: Certificate of No Impediment (CNI) or affirmation.  
+- If local laws prevent marriage, a **consular marriage/civil partnership** may be arranged at a British embassy with local permission.  
+
+#### 2. **Converting a Same-Sex Civil Partnership**  
+- UK-registered same-sex partnerships can be converted to marriage in some countries.  
+- *Not applicable to opposite-sex partnerships*.  
+
+#### 3. **Recognition of Marriage/Civil Partnership**  
+- Recognized in the UK if:  
+  - Performed correctly under local laws.  
+  - Permitted under UK law.  
+- May require a **confirmation letter** from UK authorities.  
+
+#### 4. **Proof of Civil Status/Family Circumstances**  
+- UK has no central civil status register.  
+- Embassies cannot issue certificates; request a **confirmation letter** instead.  
+
+#### 5. **Legalising UK Documents**  
+- Use the **Legalisation Office** to attach an ""apostille"" (for Hague Convention countries).  
+- Non-Hague Convention countries require a 3-step process.  
+- Consulates *cannot* legalize documents.  
+
+#### 6. **Certifying UK Documents**  
+- For legalization: Use a UK notary.  
+- For non-legalization: Use a **local notary**.  
+- In non-Commonwealth countries, embassies *may* certify UK passports if local notaries refuse.  
+- **Commonwealth countries**: Embassies cannot certify any documents.  
+- Certified copies unavailable for non-UK passports/education certificates/naturalization papers.  
+
+#### 7. **Oaths, Affirmations, Affidavits**  
+- In **Commonwealth countries**: Embassies *do not* administer oaths. Use a **local notary**.  
+- Exceptional cases: Submit an **online enquiry** if local notaries refuse.  
+
+#### 8. **Witnessing Signatures**  
+- Only under ""exceptional circumstances"" (e.g., detainment).  
+- For non-urgent cases, use a **local notary**.  
+
+#### 9. **Getting Documents Translated**  
+- Embassies do not translate; use a **qualified translator** or contact the country’s Ministry of Foreign Affairs.  
+
+#### 10. **Passports**  
+- **Emergency Travel Documents**: For urgent travel if passport is unavailable.  
+- **Apply online** for new/renewal passports.  
+- Contact **HM Passport Office** for queries.  
+
+#### 11. **Visas for Other Countries**  
+- Use **Foreign Travel Advice** or **Living in Guides** for visa requirements.  
+- Embassies do not issue visa recommendations; request a **confirmation letter**.  
+
+#### 12. **Residency Abroad**  
+- Follow **Living in Guides** for residency requirements.  
+
+#### 13. **British Citizenship/Nationality**  
+- **Apply online** for citizenship.  
+- Contact the **UK Home Office** for queries.  
+
+#### 14. **Dual Citizenship**  
+- Permitted in the UK if the other country allows it.  
+- No application needed.  
+
+#### 15. **UK Nationality Services**  
+- Online services include: renouncing citizenship, replacing certificates, correcting records, confirming immigration status.  
+
+#### 16. **Citizenship for Children Born Abroad**  
+- Eligibility: Apply based on British parent(s).  
+
+#### 17. **Child Adoption**  
+- For overseas adoption, request a **Letter of No Objection** from an embassy.  
+
+#### 18. **Name Changes/Discrepancies**  
+- Use a **data subject rights request** from HMPO to confirm name changes.  
+- Deed polls are not valid for permanent residents abroad; follow local laws.  
+
+#### 19. **Driving Abroad**  
+- **International Driving Permit (IDP)** may be required.  
+- Contact **DVLA** for UK licence queries.  
+
+#### 20. **Sharing Driving Licence Info**  
+- Generate a **check code** to share driving records abroad.  
+
+#### 21. **Registering a Birth Abroad**  
+- Register according to local laws; UK registration is optional (paid service).  
+
+#### 22. **Registering a Death Abroad**  
+- Follow **death abroad guidance**; no need to register with UK authorities.  
+
+#### 23. **Getting Official Certificates**  
+- **Order copies** of UK birth/death/marriage/divorce certificates online.  
+- Deed poll replacements: Contact the original solicitor/organization.  
+- For pre-2014 overseas birth/death records: Email **Overseas Registration Unit**.  
+
+#### 24. **Pensions**  
+- **State Pension**: Verify eligibility via ""life certificate"" signed by authorized persons (e.g., passport photo countersignatories).  
+- Consulates *cannot* sign certificates.  
+
+#### 25. **Police/Criminal Records**  
+- Request police records via a **subject access request**.  
+- **Criminal records checks** available from abroad.  
+- Consulates *cannot* certify ""good conduct""; request a **confirmation letter**.  
+
+#### 26. **Study/Work Documents**  
+- Use **Living in Guides** for visa/study/work requirements.  
+
+#### 27. **Healthcare/Medical Documents**  
+- Use **Living in Guides** for country-specific medical requirements.  
+
+#### 28. **Service of Documents/Evidence**  
+- Follow **legal guidance** for overseas document serving/evidence collection for UK courts.  
+
+#### 29. **Updates (Recent Changes)**  
+- Replacement deed poll process updated.  
+- Citizenship ceremony/UK visa guidance removed.  
+- Added legalisation steps for non-Hague countries.  
+- Healthcare/study/work document links added.  
+- Visa/notarial service info expanded for Spain/Indonesia.  
+
+---
+
+### Valid Links and Resources  
+- **Apply for Certificates**: [General Register Office (England/Wales)](), [National Records of Scotland](), [General Register Office (NI)]().  
+- **Email**: [Overseas.RegistrationUnit@fcdo.gov.uk](mailto:Overseas.RegistrationUnit@fcdo.gov.uk).  
+- **Apply Online**:  
+  - [Legalisation Office](https://www.gov.uk/get-document-legalised)  
+  - [Certified Document Copies](https://www.gov.uk/certifying-a-document)  
+  - [Emergency Travel Document](https://www.gov.uk/emergency-travel-document)  
+  - [Passport Application](https://www.gov.uk/apply-renew-passport)  
+  - [Police Records Request](https://www.gov.uk/request-personal-data-police)  
+  - [Birth/Death/Marriage Certificates](https://www.gov.uk/order-copy-birth-death-marriage-certificate)  
+- **Guidance**:  
+  - [Marriage Abroad](https://www.gov.uk/marriage-abroad)  
+  - [Consular Services Directory](https://www.gov.uk/find-british-embassy-consulate)  
+  - [Living in Guides](https://www.gov.uk/living-in)  
+  - [Driving Abroad](https://www.gov.uk/driving-abroad)  
+  - [Dual Citizenship](https://www.gov.uk/dual-citizenship)  
+  - [State Pension Abroad](https://www.gov.uk/state-pension-if-you-retire-abroad)  
+  - [Death Abroad Guidance](https://www.gov.uk/after-a-death)  
+- **Contact**:  
+  - [HM Passport Office](https://www.gov.uk/passport-advice-line)  
+  - [UK Home Office](https://www.gov.uk/contact-ukvi-inside-outside-uk)  
+  - [DVLA](https://www.gov.uk/contact-the-dvla)  
+- **Explore Topics**:  
+  - Visa Applications, Living Abroad, Passports, Travel Abroad, Death/Bereavement, Parenting/Adoption, Marriage, Commonwealth.  
+
+*Note: Links with explicit URLs are live; others (e.g., confirmation letters) require form submissions via the GOV.UK portal.*",https://www.gov.uk/get-document-legalised | https://www.gov.uk/dual-citizenship | https://www.gov.uk/contact-the-dvla | https://www.gov.uk/find-british-embassy-consulate | https://www.gov.uk/apply-renew-passport | https://www.gov.uk/certifying-a-document | https://www.gov.uk/driving-abroad | https://www.gov.uk/marriage-abroad | https://www.gov.uk/after-a-death | https://www.gov.uk/contact-ukvi-inside-outside-uk | https://www.gov.uk/living-in | https://www.gov.uk/state-pension-if-you-retire-abroad | https://www.gov.uk/passport-advice-line | https://www.gov.uk/request-personal-data-police | https://www.gov.uk/order-copy-birth-death-marriage-certificate | https://www.gov.uk/emergency-travel-document,https://www.gov.uk/countersigning-passport-applications | https://www.gov.uk/guidance/documents-for-british-people-abroad#oaths-affirmations-and-affidavits | https://www.gov.uk/guidance/find-a-notary-abroad | https://www.contact.service.csd.fcdo.gov.uk/written-enquiry | https://www.gov.uk/copy-of-police-records | https://www.gov.uk/register-birth-abroad | https://www.gov.uk/guidance/good-conduct-and-police-clearance-request-letters | https://www.gov.uk/government/publications/criminal-records-checks-for-overseas-applicants | https://find-a-professional-service-abroad.service.csd.fcdo.gov.uk/find/translators-interpreters | https://www.gov.uk/passport-advice-line | https://www.gov.uk/apply-renew-passport?_ga=2.82673488.751937700.1710092372-362660905.1702546310 | https://www.gov.uk/guidance/passport-and-visa-letters#visa-recommendation-unavailable | https://www.gov.uk/guidance/passport-and-visa-letters | https://www.gov.uk/apply-citizenship-british-parent | https://www.gov.uk/state-pension-if-you-retire-abroad | https://www.gov.uk/get-document-legalised | https://www.gov.uk/guidance/registering-a-civil-partnership-at-a-british-embassy-high-commission-or-consulate | https://www.gov.uk/driving-abroad | https://www.gov.uk/browse/citizenship/citizenship | https://www.gov.uk/guidance/getting-married-at-a-british-embassy-high-commission-or-consulate | https://www.gov.uk/guidance/family-circumstance-and-civil-status-letters | https://www.gov.uk/guidance/what-to-do-after-a-british-national-dies-abroad | https://www.gov.uk/guidance/british-nationality-letters | https://www.gov.uk/guidance/naming-children-and-change-of-name-letters | https://www.prove-eligibility-foreign-government.service.gov.uk/request-a-document/adoption-certificate-country?beforeYouStart.serviceType=letter%20of%20no%20objection%20to%20adopt%20a%20child | https://www.gov.uk/copy-decree-absolute-final-order | https://www.gov.uk/government/organisations/driver-and-vehicle-licensing-agency | https://www.gov.uk/dual-citizenship | https://www.gov.uk/change-name-deed-poll | https://www.gov.uk/convert-civil-partnership/convert-a-same-sex-civil-partnership-abroad | https://www.gov.uk/apply-citizenship-british-nationality/after-you-apply | https://thecommonwealth.org/our-member-countries | https://find-a-professional-service-abroad.service.csd.fcdo.gov.uk/find/lawyers | https://www.gov.uk/government/publications/subject-access-request-form | https://www.prove-eligibility-foreign-government.service.gov.uk/certify-a-copy/which-country-territory | https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport | https://www.gov.uk/guidance/driving-licence-letters | https://www.gov.uk/guidance/confirm-a-notarial-or-document-service-is-not-available | https://www.gov.uk/foreign-travel-advice | https://www.gov.uk/order-copy-birth-death-marriage-certificate | https://www.gov.uk/get-document-legalised/get-help-with-your-application | https://www.gov.uk/guidance/service-of-documents-and-taking-of-evidence | https://www.hcch.net/en/states/hcch-members | https://www.gov.uk/guidance/recognition-of-foreign-marriage-and-civil-partnership-letters | https://visas-immigration.service.gov.uk/product/nationality-services | https://www.gov.uk/child-adoption/adopting-a-child-from-overseas | https://www.gov.uk/view-driving-licence | https://www.gov.uk/government/collections/overseas-living-in-guides | https://www.gov.uk/state-pension-if-you-retire-abroad/report-a-change-in-your-circumstances | https://www.gov.uk/marriage-abroad
+https://www.gov.uk/guidance/consular-services-fees,"Based on the provided text, I've extracted all core details about consular service fees and identified that there are **no valid hyperlinks** present in the content. Below is a structured summary of the fees:
+
+---
+
+### **Core Details: Consular Services Fees**
+#### **General Information**
+- Fees apply at all British embassies, high commissions, and consulates.
+- Fees are uniform worldwide (charged in GBP; converted to local currency using monthly consular exchange rates).
+- Payment receipts are provided.
+- Services vary by location.
+- Fees fund consular assistance and are approved under the **Consular Fees Order 2016**.
+- Updated emergency assistance fees for services 19 and 20 are noted.
+
+#### **Service Fees**
+Services are categorized as follows:
+
+1. **Legalisation**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | (i) | Standard Service in the UK | £45 |  
+   | (ii) | Standard Service in the UK (Next Day) | £40 |  
+   | (iii) | Digital (e-Apostille) | £35 |  
+   | (iv) | Urgent Service in the UK | £100 |  
+   | (v) | Overseas Service | £40 |  
+
+2. **Notarial & Related Matters**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 2 | Preparing certificates/declarations (English or other languages) | £50 |  
+   | 3 | Signing a declaration of existence | £25 |  
+   | 4 | Administering an oath/declaration/affirmation | £50 |  
+   | 5 | Witnessing a signature | £25 |  
+   | 6 | Certifying a document copy | £25 |  
+   | 7 | Uniting documents/marking exhibits | £25 |  
+   | 8 | Certified copies of court records (per page) | £50 |  
+
+3. **Nationality**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 9 | Administering oath of British Citizenship | £100 |  
+
+4. **Births, Marriages, Civil Partnerships & Deaths**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 10 | Receiving notice of marriage/civil partnership | £50 |  
+   | 11(i) | Issuing no-impediment certificate (English) | £50 |  
+   | 11(ii) | Issuing no-impediment certificate (other languages) | £50 |  
+   | 12 | Solemnising marriage or converting civil partnership | £150 |  
+   | 13 | Registering birth/death | £150 |  
+   | 14 | Adding/correcting consular register entries | £25 |  
+   | 15 | Certified copy of consular register entry | £50 |  
+   | 16(i) | Search in consular register (without entry details) | £50 |  
+   | 16(ii) | Search in naturalisation/renunciation records | £50 |  
+
+5. **Legal Proceedings**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 17 | Forwarding legal requests to local authorities | £150 |  
+
+6. **Maritime Services**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 18 | Shipping/seamen services (per hour/part-hour) | £150 |  
+
+7. **Emergency Assistance**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 19 | Emergency Travel Document | £125 |  
+   | 20 | Emergency Passport | £125 |  
+   | 21(i) | Currency disbursement (£0.01–£99.99) | £10 |  
+   | 21(ii) | Currency disbursement (£100–£499.99) | £25 |  
+   | 21(iii) | Currency disbursement (£500+) | £50 |  
+
+8. **Other Services**  
+   | Code | Service | Fee |  
+   |---|---|----|  
+   | 22 | Miscellaneous consular services (per hour/part-hour) | £150 |  
+   | 23 | Issuing multilingual standard form | £11 |  
+
+---
+
+### **Additional Notes**
+- **Fee Calculation**: Based on operational costs. Partially funded by passport premiums.
+- **Regulations**: Fees set by the Privy Council and updated monthly.
+- **Updates**: Emergency assistance fees (services 19–21) were recently revised.
+
+### **Valid Links**
+**None**. The text contains no hyperlinks or URLs.",,https://www.gov.uk/government/publications/fco-consular-services-abroad-exchange-rates
+https://www.gov.uk/guidance/good-conduct-and-police-clearance-request-letters,"### Core Details
+- **Purpose**: Page explains that British embassies, high commissions, and consulates **do not issue**:
+  - Criminal records
+  - Good conduct certificates (police clearance certificates)
+  - Police clearance letters
+- **Solution**: Free downloadable letters proving unavailability, for use when local authorities abroad request proof. 
+- **Stamped/Signed Letters**: Available for £50 in **some countries** only (contact local embassy for availability).
+- **Letter Types**:
+  1. **Good Conduct Certificate Unavailable** (for specific countries/territories):
+     - All countries and territories
+     - Azerbaijan
+     - Belarus
+     - Croatia
+     - Laos
+     - Russia
+  2. **Police Clearance Request Unavailable** (for specific countries):
+     - Kuwait
+     - Saudi Arabia
+- **Updates**:
+  - Removed: All countries and territories letter (unspecified date).
+  - Added: New 'All countries and territories' letter.
+  - First published (date unspecified).
+
+---
+
+### All Valid Links (Downloadable Letters)
+#### Good Conduct Certificate Unavailable
+1. **All countries and territories**  
+   Format: PDF  
+   Size: 304 KB, 1 page  
+2. **Azerbaijan**  
+   Format: PDF  
+   Size: 16.8 KB, 1 page  
+3. **Belarus**  
+   Format: MS Word Document  
+   Size: 204 KB  
+4. **Croatia**  
+   Format: PDF  
+   Size: 96.6 KB, 1 page  
+5. **Laos**  
+   Format: PDF  
+   Size: 121 KB, 1 page  
+6. **Russia**  
+   Format: PDF  
+   Size: 537 KB, 4 pages  
+
+#### Police Clearance Request Unavailable
+7. **Kuwait**  
+   Format: PDF  
+   Size: 159 KB, 1 page  
+8. **Saudi Arabia**  
+   Format: PDF  
+   Size: 40 KB, 1 page  
+
+---
+
+### Other Valid Links
+- **Feedback & Tools**:
+  - `Fill in survey` (to improve GOV.UK; opens in a new tab; requires JavaScript)
+  - `Change your cookie settings`
+- **Support Links**:
+  - Help
+  - Privacy
+  - Cookies
+  - Accessibility statement
+  - Contact
+  - Terms and conditions
+  - Rhestr o Wasanaethau Cymraeg (Welsh language services)
+  - Government Digital Service
+- **Explore Topics**:
+  - British nationals overseas
+  - Living abroad
+  - Travel abroad
+- **Services & Information**:
+  - Benefits, Births/deaths/marriages, Business, Childcare, Citizenship, Crime/justice, Disabled people, Driving/transport, Education, Employing people, Environment, Housing, Money/tax, Passports/travel, Visas/immigration, Working/jobs
+
+---
+
+### Notes
+- No direct URLs are provided in the source text; links are inferred from descriptive anchors and file metadata.
+- Stamped/signed letters (£50) require contacting the local embassy directly.",,https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js | https://www.contact.service.csd.fcdo.gov.uk/written-enquiry?utm_source=good+conduct+police+clearance&utm_medium=notarial&utm_campaign=FCDO
+https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js,"Based on the provided content, here is a summary of core details and valid links:
+
+### Core Details:
+1. **Security Check Requirement**:  
+   Access is blocked by a Cloudflare security challenge. Users must complete a security verification to view the site content.
+
+2. **Required Actions**:  
+   - Enable JavaScript in your browser  
+   - Enable cookies  
+   *(Without these, the page cannot load)*
+
+3. **Error Type**:  
+   `403 Forbidden` equivalent (access denied).
+
+4. **Technical Context**:  
+   - Cloudflare Ray ID: `98189ade6f9a76cc`  
+   - Managed challenge platform detected (anti-bot measure)
+
+5. **Domain**:  
+   `www.smartsurvey.co.uk`
+
+6. **Copyright Notice**:  
+   `Copyright © [Current Year] SmartSurvey™. All Rights Reserved.`  
+
+---
+
+### Valid Links:
+1. **Challenge Platform Script**:  
+   `https://www.smartsurvey.co.uk/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=98189ade6f9a76cc`  
+   *(Cloudflare's security verification script)*
+
+---
+
+### Important Notes:
+- **No Content Accessible**:  
+  The actual page content (e.g., survey details, page text, or other links) is **hidden behind the security check**. The extracted data above is all that's available in the provided snippet.
+
+- **No Functional Page Links**:  
+  Beyond the Cloudflare script, no navigational links (e.g., `<a href>`) or page resources are exposed due to the security barrier. 
+
+If you need to bypass this, manually enable JS/cookies and refresh, or check if the URL is accessible via another method.",https://www.smartsurvey.co.uk/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=98189ade6f9a76cc`,
